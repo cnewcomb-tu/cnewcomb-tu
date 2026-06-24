@@ -1,4 +1,4 @@
-# Ahout me
+# About me
 
 I'm the **Operations Manager** for the [Department of Earth and Environmental Sciences](https://ees.tulane.edu/) at Tulane University's School of Science and Engineering in New Orleans.
  
