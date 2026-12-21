@@ -1,39 +1,42 @@
-# About me
+# Christopher Newcomb
 
-I'm the **Operations Manager** for the [Department of Earth and Environmental Sciences](https://ees.tulane.edu/) at Tulane University's School of Science and Engineering in New Orleans.
- 
+I'm an **Operations Manager II** for the [Department of Earth and Environmental Sciences](https://ees.tulane.edu/) at Tulane University's School of Science and Engineering in New Orleans.
+
 ## What I Do
- 
-I bridge the gap between academic research and operational excellence. My work spans:
- 
-- **Academic Operations**: Scheduling, facilities coordination, collections management, and departmental infrastructure
-- **Finance & Procurement**: Budget administration, vendor management, reimbursement workflows, and procurement transitions
-- **Process Improvement**: Workflow automation, data organization, and system optimization for academic teams
-- **Communications**: Marketing, student award coordination, faculty spotlights, and internal/external messaging
+
+I connect academic research and education with the operational systems that support them.
+
+- **Academic operations:** Departmental scheduling, facilities coordination, collections management, and administrative workflows
+- **Finance and procurement:** Budget administration, vendor coordination, reimbursement processes, and procurement transitions
+- **Communications and events:** Seminar series, departmental events, recruitment communications, faculty spotlights, and digital content
+- **Process improvement:** Workflow automation, data organization, documentation, and system optimization
+
 ## Background
- 
-I transitioned to academic administration in 2025 after 12+ years in **banking and finance**, working across various roles at Capital One and Citigroup. That background gives me a data-driven, process-oriented lens when tackling operational challenges in higher education.
- 
-## Tech & Tools
- 
-I work across:
-- **Microsoft 365** (Outlook, Excel, SharePoint, Teams)
-- **Python** & **Power Query** for data analysis and workflow automation
-- **Web platforms** (Drupal, Box, Canvas)
-- **HTML/CSS** for internal communications and newsletters
-- **Project management** and ad hoc problem-solving
+
+I transitioned to academic administration in 2025 after 12+ years in banking and finance, including roles at Capital One and Citigroup. I bring a data-driven, process-oriented approach to operational challenges in higher education.
+
+## Tools and Platforms
+
+- Microsoft 365 (Outlook, Excel, SharePoint, Teams)
+- Python and Power Query for data analysis and workflow automation
+- Drupal, Box, and Canvas
+- HTML/CSS for digital communications and newsletters
+- GitHub for version control, documentation, and design assets
+
 ## Current Focus
- 
-- Collections Storage Reorganization (working with visiting students and faculty)
+
+- Collections storage reorganization
 - WaveWorks/Candex procurement transition
-- Tulane brand implementation and digital communications
+- Tulane-branded design assets and digital communications
+- Faculty directory development
 - Streamlining recurring departmental workflows
+
 ## Beyond the Job
- 
-When I'm not optimizing processes, I'm involved in **condominium association governance**, learning how to apply operational rigor to real-world property management challenges.
- 
+
+I'm involved in condominium association governance, applying operational experience to property management challenges.
+
 ---
- 
-📧 **Work**: cnewcomb@tulane.edu  
-🔗 **Department**: [Earth and Environmental Sciences](https://ees.tulane.edu/)  
-📍 **Location**: New Orleans, LA
+
+**Work:** cnewcomb@tulane.edu  
+**Department:** [Earth and Environmental Sciences](https://ees.tulane.edu/)  
+**Location:** New Orleans, LA
